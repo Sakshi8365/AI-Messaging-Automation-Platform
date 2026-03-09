@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment variables (DO NOT COMMIT)
+.env
+.env.*
+!.env.example
+
+# Local state / secrets (DO NOT COMMIT)
+bot_state.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Browser profiles (contain personal WhatsApp session data)
+chrome_profile/
+selenium_profile/
+
+# Logs
+*.log
